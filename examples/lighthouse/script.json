@@ -1,0 +1,19 @@
+{
+ "title": "The Keeper Who Never Saw the Sea",
+ "voice": "en-US-AndrewNeural", "rate": "+0%", "pitch": "+0Hz", "gap": 0.3, "duration": 30.0,
+ "lines": [
+  { "at": 0.15,  "text": "The man who kept the lighthouse had never once seen the sea." },
+  { "at": 4.3,   "text": "He was born blind." },
+  { "at": 5.6,   "text": "Every night he climbed two hundred and twelve steps," },
+  { "at": 9.95,  "text": "and lit the lamp by hand." },
+  { "at": 11.5,  "text": "Forty years, it never went out." },
+  { "at": 13.4,  "text": "Then the storm hit." },
+  { "at": 14.38, "text": "The wind howled, and the lamp broke." },
+  { "at": 16.65, "text": "A fishing boat was heading straight for the rocks." },
+  { "at": 19.65, "text": "The whole town ran to the shore with torches." },
+  { "at": 21.8,  "text": "The keeper didn't." },
+  { "at": 22.95, "text": "He grabbed the rope of the old bell." },
+  { "at": 25.15, "text": "You see, in a storm like that, nobody can see a light." },
+  { "at": 28.35, "text": "But anyone can hear a bell." }
+ ]
+}
