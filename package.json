@@ -1,0 +1,3 @@
+{ "name": "ink-diorama-lite", "version": "1.0.0", "private": true, "type": "module",
+  "description": "One-take animated story Shorts: a riso-printed 3D diorama with ink lines and 2D card characters (free starter).",
+  "dependencies": { "three": "^0.187.0", "playwright": "^1.65.1" } }
